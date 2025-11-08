@@ -56,8 +56,8 @@
 
 :root {
   /* INSTRUKSI: Warna Utama - Ganti sesuai brand/tema Anda */
-  --primary-color: #3498db;     /* Warna utama (biru) - digunakan untuk button, link, aksen */
-  --secondary-color: #2980b9;   /* Gradasi/aksen untuk primary - digunakan untuk hover, gradient */
+  --primary-color: #9e34db;     /* Warna utama (biru) - digunakan untuk button, link, aksen */
+  --secondary-color: #29a3b9;   /* Gradasi/aksen untuk primary - digunakan untuk hover, gradient */
   
   /* INSTRUKSI: Warna Teks */
   --text-color: #2c3e50;        /* Warna judul dan heading (gelap) */
@@ -65,8 +65,8 @@
   --muted-color: #666;          /* Warna teks sekunder/kurang penting */
   
   /* INSTRUKSI: Warna Background */
-  --light-bg: #f8f9fa;          /* Background section terang (alternating) */
-  --white-bg: #ffffff;          /* Background putih */
+  --light-bg: #667b91;          /* Background section terang (alternating) */
+  --white-bg: #9dc2f0;          /* Background putih */
   
   /* INSTRUKSI: Gradient untuk Hero Section */
   --hero-start: #667eea;        /* Gradient hero awal (ungu-biru) */
@@ -102,9 +102,9 @@ html {
 
 body {
   /* INSTRUKSI: Ganti 'Poppins' dengan font pilihan Anda dari Google Fonts */
-  font-family: "Poppins", sans-serif;
+  font-family: "Poppins",;
   line-height: 1.6; /* SPACING: Jarak antar baris text */
-  color: #333; /* INSTRUKSI: Ubah untuk warna text default */
+  color: #000000; /* INSTRUKSI: Ubah untuk warna text default */
   background-color: #fff; /* INSTRUKSI: Ubah untuk background color website */
   overflow-x: hidden; /* EFEK: Mencegah horizontal scroll */
 }
@@ -136,7 +136,7 @@ body {
   left: 0;
   width: 100%;
   /* INSTRUKSI: Ubah background color navbar di sini */
-  background: rgba(255, 255, 255, 0.95); /* Semi-transparent white */
+  background: rgba(105, 201, 228, 0.95); /* Semi-transparent white */
   backdrop-filter: blur(10px); /* EFEK: Blur background di belakang navbar */
   border-bottom: 1px solid rgba(0, 0, 0, 0.1);
   z-index: 1000; /* PENTING: Navbar selalu di atas elemen lain */
@@ -158,20 +158,20 @@ body {
 .nav-logo a {
   font-size: 24px;
   font-weight: 700;
-  color: #2c3e50;
+  color: #000000;
   text-decoration: none;
   transition: color 0.3s ease;
 }
 
 .nav-logo a:hover {
-  color: #3498db;
+  color: #000000;
 }
 
 /* Menu navigasi */
 .nav-menu {
   display: flex;
   list-style: none;
-  gap: 30px;
+  gap: 20px;
 }
 
 .nav-link {
@@ -240,7 +240,7 @@ body {
   display: flex;
   align-items: center; /* EFEK: Vertical center */
   /* INSTRUKSI: Ganti warna gradient di sini */
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #3251db 0%, #6b0fc7 100%);
   color: white; /* INSTRUKSI: Warna text di hero */
   position: relative;
   overflow: hidden;
@@ -276,8 +276,8 @@ body {
 }
 
 .profile-img {
-  width: 300px;
-  height: 300px;
+  width: 280px;
+  height: 280px;
   border-radius: 50%;
   object-fit: cover;
   border: 5px solid rgba(255, 255, 255, 0.3);
@@ -316,7 +316,7 @@ body {
 /* ANIMASI: Cursor typing effect (kedip-kedip) */
 .cursor {
   display: inline-block;
-  background-color: #ffd700; /* INSTRUKSI: Warna cursor (match dengan highlight) */
+  background-color: #e100ca; /* INSTRUKSI: Warna cursor (match dengan highlight) */
   margin-left: 3px; /* EFEK: Jarak dari text */
   width: 3px; /* INSTRUKSI: Lebar cursor */
   animation: blink 1s infinite; /* EFEK: Animasi kedip setiap 1 detik */
@@ -337,7 +337,7 @@ body {
 /* Deskripsi singkat di hero */
 .hero-description {
   font-size: 1.1rem; /* INSTRUKSI: Ukuran text deskripsi */
-  margin-bottom: 30px; /* INSTRUKSI: Jarak ke tombol */
+  margin-bottom: 40px; /* INSTRUKSI: Jarak ke tombol */
   opacity: 0.9; /* EFEK: Sedikit transparan untuk kontras */
   line-height: 1.8; /* EFEK: Jarak antar baris */
 }
@@ -433,7 +433,7 @@ body {
 .btn {
   display: inline-block;
   padding: 12px 30px; /* INSTRUKSI: Padding (vertikal horizontal) */
-  border-radius: 5px; /* INSTRUKSI: Kelengkungan sudut */
+  border-radius: 20px; /* INSTRUKSI: Kelengkungan sudut */
   text-decoration: none;
   font-weight: 600; /* PENJELASAN: 600 = Semi-bold */
   text-align: center;
@@ -445,23 +445,23 @@ body {
 
 /* Primary button (biru) */
 .btn-primary {
-  background: #3498db; /* INSTRUKSI: Warna background (biru) */
+  background: #db3463; /* INSTRUKSI: Warna background (biru) */
   color: white; /* INSTRUKSI: Warna text */
-  border-color: #3498db; /* INSTRUKSI: Warna border (match background) */
+  border-color: #db3471; /* INSTRUKSI: Warna border (match background) */
 }
 
 /* Hover effect primary button - berubah jadi outline */
 .btn-primary:hover {
   background: transparent; /* EFEK: Background hilang saat hover */
-  color: #3498db; /* EFEK: Text jadi warna primary */
-  border-color: #3498db; /* EFEK: Border tetap */
+  color: #db34c2; /* EFEK: Text jadi warna primary */
+  border-color: #db3439; /* EFEK: Border tetap */
 }
 
 /* Secondary button (outline putih) */
 .btn-secondary {
   background: transparent; /* PENJELASAN: Transparan, hanya border */
   color: white; /* INSTRUKSI: Warna text */
-  border-color: white; /* INSTRUKSI: Warna border */
+  border-color: #db3463 ; /* INSTRUKSI: Warna border */
 }
 
 /* Hover effect secondary button - filled */
@@ -690,8 +690,8 @@ section {
   height: 100%; /* EFEK: Full height parent */
   background: linear-gradient(
     90deg,
-    #3498db,
-    #2980b9
+    #42db34,
+    #020b92
   ); /* INSTRUKSI: Gradient warna progress */
   border-radius: 4px; /* INSTRUKSI: Match parent radius */
   width: 0; /* PENJELASAN: Initial 0, diset via JS dengan data-width */
